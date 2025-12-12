@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "199056951362",
+    "project_id": "uas-ecopatrol",
+    "storage_bucket": "uas-ecopatrol.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199056951362:android:1fe64074574de0a4a745db",
+        "android_client_info": {
+          "package_name": "com.example.uas_ecopatrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMtU0eFaAl1Y5QLIRglQdWDYuWJf7AzPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
